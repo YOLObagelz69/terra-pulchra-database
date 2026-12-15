@@ -1,8 +1,8 @@
 ---
-{"dg-publish":true,"permalink":"/time/timeline-2-0/","tags":["Lore/Time"],"updated":"2026-12-15T02:32:25.442-08:00","dg-note-properties":{"tags":["Lore/Time"]}}
+{"dg-publish":true,"permalink":"/time/timeline-2-0/","tags":["Lore/Time"],"updated":"2026-12-15T02:35:25.011-08:00","dg-note-properties":{"tags":["Lore/Time"]}}
 ---
 
-*May The Lord grant me the strength to update this.*
+*May [[NPCs/Jordan\|The Lord]] grant me the strength to update this.*
 
 Entries will be formatted with both daily and hourly events happening chronologically, so as time goes on it you may have to scroll a while to reach the most recent events.
 

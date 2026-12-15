@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/np-cs/charlie/charlie/","tags":["Groups/CharliesAngels","Characters/NPC"],"updated":"2026-11-07T16:08:12.859-08:00","dg-note-properties":{"tags":["Groups/CharliesAngels","Characters/NPC"],"aliases":["\"C\"","Chuck","Roadkill"]}}
+{"dg-publish":true,"permalink":"/np-cs/charlie/charlie/","tags":["Groups/CharliesAngels","Characters/NPC"],"updated":"2026-12-15T02:14:39.575-08:00","dg-note-properties":{"tags":["Groups/CharliesAngels","Characters/NPC"],"aliases":["\"C\"","Chuck","Roadkill","The Burned Man"]}}
 ---
 
 Evil ass sonovabitch

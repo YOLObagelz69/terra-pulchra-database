@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/players/mhathair-nadur/","tags":["Characters/PC","Characters/Fatebound"],"updated":"2026-11-07T16:08:06.834-08:00","dg-note-properties":{"tags":["Characters/PC","Characters/Fatebound"],"aliases":["Mháthair"],"Player":"Mophy","Birthday":"Effulheim 24th, 7461b - 20/00:00 - Ferun - Full Moon","Age":"848 Years Old"}}
+{"dg-publish":true,"permalink":"/players/mhathair-nadur/","tags":["Characters/PC","Characters/Fatebound"],"updated":"2026-12-15T01:32:42.669-08:00","dg-note-properties":{"tags":["Characters/PC","Characters/Fatebound"],"aliases":["Mháthair"],"Player":"Mophy","Birthday":"Effulheim 24th, 7461b - 20/00:00 - Ferun - Full Moon","Age":"848 Years Old"}}
 ---
 
 A niaive druid born in the forests of [[Locations/Continent of Nagare Ni Sakaiatte Tatsue/Nagare Ni Sakaiatte Tatsue\|Nagare Ni Sakaiatte Tatsue]] to a tribe of druidfolk that no longer walk this earth, Mháthair Nádúr spends her time within Pulchra Terra searching for information about the [[Locations/Chain Franchises/Celestial Trees\|Celestial Trees]]. Despite their shared distrust in eachother, Mháthair has managed to become a valued, and even trusted to some, member of the [[!Players/The Players\|Player Party]].
@@ -8,7 +8,7 @@ In combat she excells at long distance healing, managing to effectively stave de
 
 
 
-62.5/200 Hours spent researching Subclass Tome
+70.5/200 Hours spent researching Subclass Tome
 	+3 - on the way from [[Locations/Continent of In-Posterum/Region of Arkanas/Nemoros/Nemoros\|Nemoros]]
 	+8 - while sailing to the [[Locations/Continent of Cauldear/Region of Cynndarr/South Star/South Star\|South Star]]
 	+4 - while sailing to the [[Locations/Continent of Cauldear/Region of Cynndarr/South Star/South Star\|South Star]]
@@ -18,14 +18,13 @@ In combat she excells at long distance healing, managing to effectively stave de
 	+5 - while camping on the travels to [[Locations/Continent of Cauldear/Region of Cynndarr/Parfaite/Parfaite\|Parfaite]]
 	+6 - while resting in the [[Locations/Continent of Cauldear/Region of Cynndarr/Parfaite/WLW Bar\|WLW Bar]]
 	+3 - yayayyy Mhathair boon
-	+4 - Traveling to [[Locations/Continent of Cauldear/Region of Cyllvarr/Agréable\|Agréable]]
-	+6 - Evening after travels to [[Locations/Continent of Cauldear/Region of Cyllvarr/Agréable\|Agréable]]
+	+4 - Traveling to [[Locations/Continent of Cauldear/Region of Cyllvarr/Agréable/Agréable\|Agréable]]
+	+6 - Evening after travels to [[Locations/Continent of Cauldear/Region of Cyllvarr/Agréable/Agréable\|Agréable]]
 	+8 - In military lodging on the border of [[Locations/Continent of Cauldear/Region of Cynndarr/Cynndarr\|Cynndarr]].
-	+4 - On the road to [[Locations/Continent of Cauldear/Region of Cyllvarr/Agréable\|Agréable]]
+	+4 - On the road to [[Locations/Continent of Cauldear/Region of Cyllvarr/Agréable/Agréable\|Agréable]]
+	+8 - During rest in [[Locations/Continent of Cauldear/Region of Cyllvarr/Agréable/Agréable\|Agréable]]
 	
-
-
-#### Project Save the World
+#### [[Project Save the World\|Project Save the World]]
 ---
 ##### Pre Campaign (Moph Session 0)
 During her travels though [[Locations/Continent of Nagare Ni Sakaiatte Tatsue/Nagare Ni Sakaiatte Tatsue\|Nagare Ni Sakaiatte Tatsue]], [[!Players/Mháthair Nádúr\|Mháthair Nádúr]] encountered a golden bear being hunted by a group of men. She saved [[Locations/Chain Franchises/Celestial Trees\|The Bear]] from the [[Locations/Chain Franchises/Hunter's Guild\|hunters]], and was informed by a [[Mystical Lady\|mystical lady]] of the [[Locations/Chain Franchises/Celestial Trees\|Celestial Beasts']] role in keeping the world coherent. She also informs Mháthair of the other three beasts, and encourages her to leave the continent and search for a way to help them.

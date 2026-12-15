@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/time/timeline-2-0/","tags":["Lore/Time"],"updated":"2026-11-07T16:24:01.790-08:00","dg-note-properties":{"tags":["Lore/Time"]}}
+{"dg-publish":true,"permalink":"/time/timeline-2-0/","tags":["Lore/Time"],"updated":"2026-12-15T02:24:31.659-08:00","dg-note-properties":{"tags":["Lore/Time"]}}
 ---
 
 *May The Lord grant me the strength to update this.*
@@ -138,7 +138,7 @@ The Heist
 - 7:00 - Morning
 	When [[!Players/The Players\|The Party]] awaken, we find [[NPCs/Azuley Alastair\|Azuley Alastair]] at front doors of the [[Locations/Chain Franchises/Fighter's Guild\|Fighter's Guild]], inviting [[!Players/The Players\|The Party]] to his quarters. Upon arriving, we enter an elevator that rises up to the top floor of [[Locations/Continent of In-Posterum/Region of Arkanas/Nemoros/The Center of the World\|The Center of the World]]. Upon [[NPCs/Azuley Alastair\|Alastair's]] throne, he explains how [[NPCs/Charlie/Charlie\|Charlie]] has been terrorizing not just [[Locations/Continent of In-Posterum/Region of Arkanas/Nemoros/Nemoros\|Nemoros]], but neighboring nations within [[Locations/Continent of In-Posterum/In-Posterum\|In-Posterum]]. Because of this, he offers us help in defeating [[NPCs/Charlie/Charlie\|Charlie]] through the power and influence we would gain by assisting neighboring cities with their issues. After some deliberation, [[!Players/The Players\|The Party]] eventually agrees.
 	==New Quest - Assist [[NPCs/Azuley Alastair\|Azuley Alastair]] in [[NPCs/Charlie/Charlie\|Charlie's]] Demise.==
-		- Go to the city of [[Locations/Continent of Cauldear/Region of Cyllvarr/Belle\|Belle]], [[Locations/Continent of Cauldear/Region of Cyllvarr/Cyllvarr\|Cyllvarr]] and assist [[NPCs/Azuley Alastair\|Alastair's]] personal barons to a eliminate dangerous person, and bring back their belongings.
+		- Go to the city of [[Locations/Continent of Cauldear/Region of Cyllvarr/Belle\|Belle]], [[Locations/Continent of Cauldear/Region of Cyllvarr/Cyllvarr\|Cyllvarr]] and assist [[NPCs/Azuley Alastair\|Alastair's]] personal barons to eliminate a dangerous person, and bring back their belongings.
 		- Go to the continent of [[Locations/Continent of Midgard/Midgard\|Midgard]] and find [[Locations/Continent of Midgard/Hearth\|Hearth]]. Speak to [[Jarl Bulgarin\|Jarl Bulgarin]] and inform him we were sent by [[NPCs/The Emperor of Nemoros\|The Emperor of Nemoros]] to find and defeat [[Rylir\|Rylir]].
 		- Go to the continent of [[Locations/Continent of Geb/Geb\|Geb]] and speak with [[The Pharoah\|The Pharoah]]. Track down his defected advisor and bring back sensitive documents.
 		- Go to the continent of [[Locations/Continent of Nagare Ni Sakaiatte Tatsue/Nagare Ni Sakaiatte Tatsue\|Nagare Ni Sakaiatte Tatsue]] and speak to War Counselor [[Tao Shun\|Tao Shun]] who has urgent matters of war which need investigated. 
@@ -152,7 +152,7 @@ The Heist
 	After this, the party decides to go to the airship behind [[Locations/Continent of In-Posterum/Region of Arkanas/Nemoros/Nemoros\|Nemoros]], but [[!Players/Texaqou Squall\|Texaqou Squall]] tactically returns to the [[Locations/Chain Franchises/Fighter's Guild\|Fighter's Guild]] to ensure that [[Worldly Possessions/Vehicles/Landlocked/The Party's Trusty Cart\|The Party's Trusty Cart]] was indeed delivered to the ship, meeting a random [[Autistic Child\|Autistic Child]] in the stables.
 - 16:00 - Evening
 	[[!Players/The Players\|The Party]] meets at the back gate in order to go to the [[Locations/Continent of In-Posterum/Region of Arkanas/Nemoros/Nemoros Air Strip\|Nemoros Air Strip]]. Here they see a large galleon without masts or sails, but instead with huge purple glowing crystals. Heading this ship is [[NPCs/Captain Leohard\|Captain Leohard]], an 8 feet tall, heavily muscled, traditionally clothed pirate captain complete with a peg leg, parrot, and eye patch covering a completely good eye.
-	After much deliberation, [[!Players/The Players\|The Party]] decide on the path they will take on their beautiful quest. They decide to head to [[Locations/Continent of Cauldear/Region of Cyllvarr/Belle\|Belle]], and after persuading the captain they will take a detour to the [[Locations/Continent of In-Posterum/Region of Oalorial/Flava Forest\|Flava Forest]] to investigate the home of [[Locations/Chain Franchises/Celestial Trees\|The Bird]].
+	After much deliberation, [[!Players/The Players\|The Party]] decide on the path they will take on their beautiful quest. ==They decide to head to [[Locations/Continent of Cauldear/Region of Cyllvarr/Belle\|Belle]] to assist [[NPCs/Azuley Alastair\|Alastair]]==, and after persuading the captain they will take a detour to the [[Locations/Continent of In-Posterum/Region of Oalorial/Flava Forest\|Flava Forest]] to investigate the home of [[Locations/Chain Franchises/Celestial Trees\|The Bird]].
 ###### Augry 24th, 8309a - Ferun - Waning Gibbous
 - 20:00/00:00 - Midnight
 	[[!Players/The Players\|The Party]] arrive at the [[Locations/Continent of In-Posterum/Region of Oalorial/Flava Forest\|Flava Forest]] and see the massive [[Locations/Chain Franchises/Celestial Trees\|Celetial Tree]], and it is clear that both it and the surrounding forests are very, very dead. Near the tree [[!Players/The Players\|The Party]] also finds a toppled nest, with the ravaged children of [[Locations/Chain Franchises/Celestial Trees\|The Bird]], all cold from their merciless killing.  [[!Players/Texaqou Squall\|Texaqou Squall]] inspects the top of the tree, but [[!Players/Mháthair Nádúr\|Mháthair]] makes her way to the heart of the tree to meditate. 
@@ -270,7 +270,7 @@ The Heist
 ###### Aieful 4th, 8309a - Ferun - Full Moon
 - 7:00 - Morning
 	[[!Players/Noémie\|Noémie]] eats a suspicious "griffin" omelet that costed 2 gold. 
-	[[!Players/The Players\|The Party]] departs the gates of [[Locations/Continent of Cauldear/Region of Cynndarr/Parfaite/Parfaite\|Parfaite]] to continue on the road to [[Locations/Continent of Cauldear/Region of Cyllvarr/Agréable\|Agréable]].
+	[[!Players/The Players\|The Party]] departs the gates of [[Locations/Continent of Cauldear/Region of Cynndarr/Parfaite/Parfaite\|Parfaite]] to continue on the road to [[Locations/Continent of Cauldear/Region of Cyllvarr/Agréable/Agréable\|Agréable]].
 	While traveling, [[!Players/Mháthair Nádúr\|Mháthair]] notices that the regional fauna are bigger, more extravagant and there seems to be a lesser population of predatory animals. They also seem more magically inclined, perhaps not through power but because of an enhanced connection to the local natural energies.
 - 16:00 - Evening
 	Despite [[!Players/Mháthair Nádúr\|Mháthair's]] reservations, [[!Players/Tarx\|Tarx]] and [[!Players/Texaqou Squall\|Tex]] begin hunting local fowl. She feels nature react to to death of the birds differently than within [[Locations/Continent of In-Posterum/In-Posterum\|In-Posterum]], so she strongly advises against hunting while within [[Locations/Continent of Cauldear/Cauldear\|Cauldear]] unless it is completely necessary. 
@@ -310,7 +310,7 @@ The Heist
 	- Combat ends.
 - 4:00 - Night - Post Combat
 	[[!Players/Noémie\|Noémie]], tracking one of them with her Quarry, triangulates their location and confirms that they are holding out in [[Locations/Continent of In-Posterum/Region of Oalorial/Golden Fields\|Golden Fields]].
-	[[!Players/The Players\|The Party]] departs immediately from their camp to make progress to [[Locations/Continent of Cauldear/Region of Cyllvarr/Agréable\|Agréable]].
+	[[!Players/The Players\|The Party]] departs immediately from their camp to make progress to [[Locations/Continent of Cauldear/Region of Cyllvarr/Agréable/Agréable\|Agréable]].
 - 17:00 - Dusk
 	While everyone attempts to decompress, a worm fight breaks out.
 	[[!Players/Mháthair Nádúr\|Mháthair]] gets to pet a Cauldearian Deer during her watch.
@@ -324,8 +324,103 @@ The Heist
 	[[!Players/The Players\|The Party]] are let into a military installation for rest, and [[!Players/The Players\|The Party]] split to read and sleep.
 ###### Aieful 8th, 8309a - Wharfenn - Waxing Crescent
 - 5:00 - Dawn
-	[[!Players/The Players\|The Party]] departs from the [[Locations/Continent of Cauldear/Region of Cynndarr/Cynndarr\|Cynndarr]]/[[Locations/Continent of Cauldear/Region of Cyllvarr/Cyllvarr\|Cyllvarr]] border, once more on their journey to [[Locations/Continent of Cauldear/Region of Cyllvarr/Agréable\|Agréable]].
+	[[!Players/The Players\|The Party]] departs from the [[Locations/Continent of Cauldear/Region of Cynndarr/Cynndarr\|Cynndarr]]/[[Locations/Continent of Cauldear/Region of Cyllvarr/Cyllvarr\|Cyllvarr]] border, once more on their journey to [[Locations/Continent of Cauldear/Region of Cyllvarr/Agréable/Agréable\|Agréable]].
 - 17:00 - Dusk
-	[[!Players/The Players\|The Party]] reaches a small stone wall, recognized to be the gates of [[Locations/Continent of Cauldear/Region of Cyllvarr/Agréable\|Agréable]]. Looking above it, two guards sit upon the portcullis with their backs turned. Turning around hearing the arrival of [[!Players/The Players\|The Party]], we notice they have matching toothy smiles, and they both synchronize an ominous greeting.
+	[[!Players/The Players\|The Party]] reaches a small stone wall, recognized to be the gates of [[Locations/Continent of Cauldear/Region of Cyllvarr/Agréable/Agréable\|Agréable]]. Looking above it, two guards sit upon the portcullis with their backs turned. Turning around hearing the arrival of [[!Players/The Players\|The Party]], we notice they have matching toothy smiles, and they both synchronize an ominous greeting.
 	Session Ends.
 ##### Session 7ao
+###### Aieful 8th, 8309a - Wharfenn - Waxing Crescent
+- 18:00 - Night
+	[[!Players/The Players\|The Party]] is welcomed into [[Locations/Continent of Cauldear/Region of Cyllvarr/Agréable/Agréable\|Agréable]] as the public, despite the darkness, is surrounded and welcomed into the town. They arrive at the doorstep of a large, five star hotel called [[Locations/Continent of Cauldear/Region of Cyllvarr/Agréable/New Heights\|New Heights]]. [[!Players/Mháthair Nádúr\|Mháthair]] is oblivious, but the rest of [[!Players/The Players\|The Party]] are incredibly suspicious of the overly cheerful nature of the town. 
+	Stepping forward, greeters at the doors claim stay at the hotel is free, to [[!Players/Texaqou Squall\|Texaqou's]] great suspicion. 
+	[[!Players/Mháthair Nádúr\|Mháthair]] and [[NPCs/Fatebound/Mariachi\|Mariachi]] stay back with [[Worldly Possessions/Vehicles/Landlocked/The Party's Trusty Cart\|The Party's Trusty Cart]].
+	Entering the [[Locations/Continent of Cauldear/Region of Cyllvarr/Agréable/New Heights\|New Heights]], they see incredibly modern building with beautiful wood floors, polished white stone walls and elaborate detailing. The clerk asks for [[!Players/The Players\|The Party's]] team name, to much deliberation. 
+- 19:00 - Night
+	Deciding on [[!Players/The Players\|Category EIGHT]], we are shuttled to the deluxe suite. There is an elaborate kitchen, a beautiful balcony, fountains and the stereotypical rich people installments. The roof has workout stations, but seemingly lacks railings of any kind.
+	[[!Players/Mháthair Nádúr\|Mháthair]] finds herself in the garage, with dozens of workers clearing the garage of tools and dust, and putting up a makeshift room for her and [[NPCs/Fatebound/Mariachi\|Mariachi]]. She notices it was clearly put up recently, but she thanks them and they leave.
+	[[!Players/Eleanor\|Eleanor]] leaves the building, and finds they pulled up an elaborate chariot pulled by racehorses. She gets nervous and returns to the building. She attempts to detect their thoughts, and hears a very concerning speech. 
+###### Aieful 9th, 8309a - Ferun - Waxing Gibbous
+- 00:30 - Night
+	[[!Players/Noémie\|Noémie]] opens the door to a group of nearly naked elves inviting her to the sauna. 
+	The same thing happens to [[!Players/Mháthair Nádúr\|Mháthair]] and [[NPCs/Fatebound/Mariachi\|Mariachi]], who accept. They are both bathed, and [[NPCs/Fatebound/Mariachi\|Mariachi]] is completely deep cleaned for likely the first time in months.
+	[[!Players/Texaqou Squall\|Tex]] is harassed by an additional group.
+- 1:00 - Night
+	One again [[!Players/The Players\|Category EIGHT]] is interrupted with offers of food. Most accept, and then everyone begins their rest/reading.
+	During the evening, [[!Players/The Players\|Category EIGHT]] (minus [[!Players/Eleanor\|Eleanor]] and [[!Players/Mháthair Nádúr\|Mháthair]]) feel weirdly at peace, seeming to be at the beginnings of some sort of charm.
+- 5:00 - Dawn
+	[[!Players/The Players\|Category EIGHT]] is awoken by a dining service with a huge breakfast.
+	[[!Players/Texaqou Squall\|Texaqou]] gains a useless tiny parachute.
+	[[!Players/Mháthair Nádúr\|Mháthair]], [[!Players/Noémie\|Noémie]] and [[!Players/Texaqou Squall\|Tex]] get little gift bags with several hundred gold inside each.
+- Later
+	[[!Players/Texaqou Squall\|Texaqou]] aura farms on the roof.
+	[[!Players/Tarx\|Tarx]] grows uneasy and begins to leave the city.
+- 7:00 - Morning
+	[[!Players/Noémie\|Noémie]] asks a hotel worker for the history of [[Locations/Continent of Cauldear/Region of Cyllvarr/Agréable/Agréable\|Agréable]]. He speaks about the inherent altruism present in the town, which makes [[!Players/Noémie\|Noémie]] incredibly suspicious.
+	She then calls a worker, asking for the [[Worldly Possessions/Vehicles/Landlocked/The Party's Trusty Cart\|The Cart]]. The worker escorts her to the garages.
+	[[!Players/Tarx\|Tarx]] continues her path to the edge of the city. 
+- 7:20 - Morning
+	[[!Players/Tarx\|Tarx]] comes across a massive group of people, skirting through buildings to escape them.
+	She are accosted by a random lady. She attempts to persuade [[!Players/Tarx\|Tarx]] to return to the center of the city, advising against the outskirts.
+	After avoiding the lady, [[!Players/Tarx\|Tarx]] hears a voice in her head. She is instantly feeble-minded, losing the ability to speak, cast or control herself.
+	She somehow escapes, dashing into the forest in her feeble state towards the biggest tree near-bye. Damn.
+- 8:00 - Morning
+	[[!Players/Texaqou Squall\|Texaqou]] is accosted by a bird sitting on his shoulder. He attempts to leave to find his friends, but is interrupted. He manages to shake them, and makes his way to the suite.
+- 8:10 - Morning
+	[[!Players/Texaqou Squall\|Texaqou]] gathers the members of [[!Players/The Players\|The Party]] within the suite away from the nearest doors.
+	He speaks of watchers in the city attempting to keep them there.
+	They gather into bags and jump out a window to escape.
+- 8:30 - Morning
+	[[!Players/Noémie\|Noémie]] joins [[!Players/Mháthair Nádúr\|Mháthair]] in the garage, and they prepare [[Worldly Possessions/Vehicles/Landlocked/The Party's Trusty Cart\|The Cart]] for when the rest of [[!Players/The Players\|The Party]] joins them.
+- 9:00 - Morning
+	[[!Players/The Players\|The Party]] meets up, and prepares to leave. One of the greeters stops them, and tells them that [[!Players/Tarx\|Tarx]] was brought back to their leader. They reluctantly decide to visit [[NPCs/Xanathar\|Xavier]], the leader of [[Locations/Continent of Cauldear/Region of Cyllvarr/Agréable/Agréable\|Agréable]].
+- ??? - ???
+	[[!Players/Tarx\|Tarx]] is dragged into a dungeon below a castle like building. Seeing a pile of treasures, she sees a huge, dark entity on top of it.
+- Later - Morning
+	[[!Players/The Players\|The Party]] enters the lobby of what seems like a real world bank. Entering the back room, a human in a huge cloak, scepter and massive crown can be seen. Looking closer, we see he is a child on this throne.
+	[[NPCs/Xanathar\|Xavier]], very deceptive, reveals he seems to know of our identities even without showing it beforehand.
+	He additionally reveals that he is basically in control of all the citizens in the city. 
+	He is basically insane, threatening us with both [[!Players/Tarx\|Tarx's]] and our lives. He claims he will give our team member back if we do favors for him, telling us to await for further instruction.
+	==[[!Players/Texaqou Squall\|Tex]] is sent to do something devious to a child named Timmy.==
+	==[[!Players/Noémie\|Noémie]] is sent to a rich part of the city, to the ''Rockwells''.==
+	==[[!Players/Mháthair Nádúr\|Mháthair]] is sent to "The Henderson's"==
+	After this, he taps his scepter and a screen comes up, showing the three of us.
+	- [[!Players/Texaqou Squall\|Texaqou]] - 11:00 - Midday
+		He arrives to Timmy's lemonade stand. [[NPCs/Xanathar\|Xavier]] commands him to make the child cry. He claims Timmy has been too happy, claiming that this simply must change.
+		[[!Players/Texaqou Squall\|Texaqou]] argues back, and [[NPCs/Xanathar\|Xavier]] banters back.
+	- [[NPCs/Xanathar\|Xavier's Lair]] - Midday
+		[[NPCs/Xanathar\|Xavier]] suggests raising the stakes, threatening the lives of either the group in his lair or [[!Players/Texaqou Squall\|Tex]] if he fails. He also gives him a time limit of 13 minutes.
+	- [[!Players/Texaqou Squall\|Texaqou]] - 11:00 - Midday
+		[[!Players/Texaqou Squall\|Texaqou]] tells the worst goblin joke we've ever heard. He begins shaming the kid for his mediocre lemonade. -- [[NPCs/Xanathar\|Xavier]] unimpressed -- 
+		[[!Players/Texaqou Squall\|Texaqou]] tells the kid to give the money he made back, or he'll blow the stand down. Arguing, the kid claims he's allowed to. He runs inside, grabbing his mother. Watching the stand blow away, he nearly cries, but manages against it. 
+		Taking desperate matters, [[!Players/Texaqou Squall\|Tex]] grabs the kid and runs up the hotel building to scare the piss out of him.
+		[[!Players/Texaqou Squall\|Tex]] asks the nearby birds for target practice. -- [[NPCs/Xanathar\|Xavier]] VERY impressed --
+		The sky blackens as [[!Players/Texaqou Squall\|Tex]] throws little Timmy off the building, and the birds swarm him with a hail of shits.
+		After a beautiful flight, [[!Players/Texaqou Squall\|Tex]] catches the kid. Timmy is gagging, crying, accidentally eating the bird shit, just all around traumatized.
+	- [[NPCs/Xanathar\|Xavier's Lair]] - 11:30 - Afternoon
+		[[NPCs/Xanathar\|Xavier]] was INCREDIBLY impressed by this.
+	- [[!Players/Noémie\|Noémie]] - 12:15 - Afternoon
+		[[!Players/Noémie\|Noémie]] arrives to the Rockwell's household. She is commanded by [[NPCs/Xanathar\|Xavier]] to break up their marriage.
+		She enters with duty.
+		Upon being greeted by Mrs. Rockwell, [[!Players/Noémie\|Noémie]] asks for her fiancé, to the shock of Mrs. Rockwell. 
+		Mrs. Rockwell charges into the house enraged at Mr. Rockwell. 
+		Mrs. Rockwell runs into the office, grabs a gun, and unloads the mag into one Roger Rockwell. Turning her gun to [[!Players/Noémie\|Noémie]], She attempts to seduce Janice Rockwell.
+	- [[NPCs/Xanathar\|Xavier's Lair]] - Afternoon
+		His head is in his hands, with tears streaming down his face in pure joy.
+	- [[!Players/Noémie\|Noémie]] - 12:15 - Afternoon
+		She continues, and leaves.
+	- [[!Players/Mháthair Nádúr\|Mháthair]] - 12:30 - Afternoon
+		[[!Players/Mháthair Nádúr\|Mháthair]] reaches the house of Martha. She is very kindly welcomed in to her house, and introduced to Trixie, the giant robot who acts as security for Martha's house. [[!Players/Mháthair Nádúr\|Mháthair]] has some reservations about killing Martha, but she got the idea to 'service' the robot to do it for her. Heading to the back room she finds the parchment that controls Trixie, and then the security options. She activates the security, followed by loud stomping in a different room and finds a button called "Initiate Nuclear Option". Debating it, she presses the button. Feeling the weight of what that could possibly mean, she leaves the house of Martha as soon as possible. 
+		Just as [[!Players/Mháthair Nádúr\|Mháthair]] gets some distance away from the house, she hits a magical barrier put up by [[NPCs/Xanathar\|Xavier]]. Before she has time to plan around it, a small moth sized hole opens and she manages to escape. Behind her, a blinding light erupts from the late Martha's home, as every person, house, street and block are instantly atomized by a plasmic fireball contained by the barrier. She kneels, realizing the full power of what she just did, but before she can brood too long she is summoned back to the town hall by [[NPCs/Xanathar\|Xavier]].
+- 14:00 - Afternoon
+	Meeting back up, [[!Players/The Players\|The Party]] is invited into the basement of [[Locations/Continent of Cauldear/Region of Cyllvarr/Agréable/Agréable\|Agréable]]. Following where directed, [[!Players/The Players\|Category EIGHT]] (Minus [[!Players/Tarx\|Tarx]]) reach an elevated platform with the aforementioned [[!Players/Tarx\|Tarx]] chained up. 
+	A figure, hidden in shadows upon a mountain of wealth emerges, revealing a spherical creature, blue and scaly with 10 tentacles topped with eyes. He reveals his name to be [[NPCs/Xanathar\|Xanathar]]. 
+	He thanks [[!Players/The Players\|The Party]] for their actions, claiming to have brightened his week (No small task, he claims), and asks for one final favor. Bringing a book to the party, and explains that handing these fliers out will help convince others to come to [[Locations/Continent of Cauldear/Region of Cyllvarr/Agréable/Agréable\|Agréable]]. His request is to ==bring the fliers to the four major continental cities in Pulchra Terra; [[Locations/Continent of In-Posterum/In-Posterum\|In-Posterum]], [[Locations/Continent of Nagare Ni Sakaiatte Tatsue/Nagare Ni Sakaiatte Tatsue\|Nagare Ni Sakaiatte Tatsue]], [[Locations/Continent of Geb/Geb\|Geb]] and [[Locations/Continent of Midgard/Midgard\|Midgard]]==. He explains that it is an optional request, but it would be *greatly* appreciated.
+	[[!Players/Tarx\|Tarx]] is released from her feeblemindedness upon our acceptance, and	[[!Players/Noémie\|Noémie]] and [[!Players/Yunai\|Yunai]] are gifted two porcelain masks as a token of appreciation from [[NPCs/Xanathar\|Xanathar]].
+	As soon as her mind is her own again, [[!Players/Tarx\|Tarx]] begins insulting him, but [[NPCs/Xanathar\|Xanathar]] simply giggles at this. Being led out, [[!Players/Tarx\|Tarx]] rejoins [[!Players/The Players\|Category EIGHT]] and they make their leave.
+	Finding [[Worldly Possessions/Vehicles/Landlocked/The Party's Trusty Cart\|The Party's Trusty Cart]], [[!Players/The Players\|The Party]] leave the cursed state of [[Locations/Continent of Cauldear/Region of Cyllvarr/Agréable/Agréable\|Agréable]].
+	
+	Completing ==The Beholder's Odd Requests==, [[!Players/The Players\|Category EIGHT]] gains experience; Causing [[!Players/Mháthair Nádúr\|Mháthair]] to reach level 9. [[!Players/The Players\|The Party]] officially ascends to [[!Players/The Players\|Category NINE]].
+##### Session 8ao
+###### Aieful 9th, 8309a - Ferun - Waxing Gibbous
+- 14:00 - Afternoon
+	

@@ -5,7 +5,7 @@
 A region within the continent of [[Locations/Continent of Cauldear/Cauldear\|Cauldear]].
 
 
-Notable cities are [[Locations/Continent of Cauldear/Region of Cyllvarr/Agréable\|Agréable]] and [[Locations/Continent of Cauldear/Region of Cyllvarr/Belle\|Belle]].
+Notable cities are [[Locations/Continent of Cauldear/Region of Cyllvarr/Agréable/Agréable\|Agréable]] and [[Locations/Continent of Cauldear/Region of Cyllvarr/Belle\|Belle]].
 
 Ports
 	[[Locations/Continent of Cauldear/Region of Cyllvarr/North Star\|North Star]]

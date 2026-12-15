@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/worldly-possessions/magic-shit/magic-items/","tags":["WorldlyPossession/Magic"],"updated":"2026-11-07T16:10:13.653-08:00","dg-note-properties":{"tags":["WorldlyPossession/Magic"]}}
+{"dg-publish":true,"permalink":"/worldly-possessions/magic-shit/magic-items/","tags":["WorldlyPossession/Magic"],"updated":"2026-12-11T19:05:46.878-08:00","dg-note-properties":{"tags":["WorldlyPossession/Magic"]}}
 ---
 
 A comprehensive list of Magical Items [[!Players/The Players\|The Players]] have collected and their sources
@@ -17,8 +17,8 @@ A comprehensive list of Magical Items [[!Players/The Players\|The Players]] have
 	(0) Rainbow ???
 
 
-- Amulet of the Sun and Moon - [[Locations/Night Realm/Night Realm\|Night Market]] ==WIP==
-	does somfin
+- Amulet of the Dawn and Dusk - (Neck Slot) - [[Locations/Night Realm/Night Realm\|Night Market]]
+	Bless or Bane a target with a d12, or more targets with lower die sizes.
 - Auto-Hit Scimitar - Gift from ==[[NPCs/Fatebound/Jerome\|Jerome]]==
 	If an attack roll misses your target, can choose to hit instead. If the attack would hit anyway, can choose to crit.
 	Can be used 1x per turn.
@@ -28,8 +28,8 @@ A comprehensive list of Magical Items [[!Players/The Players\|The Players]] have
 	The wearer gains +2 to any projectile attacks and damage. They used to be cursed, preventing any projectile attacks to be made, but this has been resolved.
 - Cask of Preserving - [[!Players/Eleanor\|Eleanor]] Family Home
 	Similar to bag of holding, but specifically for food. Preserves any organics inside as though frozen in time.
-- Cape of Foresight - Looted from decrepit mansion in [[Locations/Continent of In-Posterum/Region of Arkanas/Honeywood\|Honeywood]] ==WIP==
-	checks creature's health
+- Cape of Foresight - Looted from decrepit mansion in [[Locations/Continent of In-Posterum/Region of Arkanas/Honeywood\|Honeywood]]
+	Roll an insight check against a target's deception, if you succeed you know their exact health.
 - Cloak of Damage Resistances - [[!Players/Eleanor\|Eleanor]] Family Home ==WIP==
 	does somfin
 - Crossbow of 2x bolts/attack - ??? ==WIP==
@@ -52,7 +52,8 @@ A comprehensive list of Magical Items [[!Players/The Players\|The Players]] have
 - Living Armor - Looted from decrepit mansion in [[Locations/Continent of In-Posterum/Region of Arkanas/Honeywood\|Honeywood]] ==WIP==
 	armah
 - Living Blade - Looted from decrepit mansion in [[Locations/Continent of In-Posterum/Region of Arkanas/Honeywood\|Honeywood]] ==WIP==
-	swaows
+	As a bonus action, the sword gains life. The sword can fly 50ft and make an attack action.
+	The blade has +5 to attack, deals 2d6 +5 slashing and can be moved or attack again.
 - Magic Tackle Box - Bought from [[Locations/Chain Franchises/The Exchange\|The Exchange]] in [[Locations/Continent of In-Posterum/Region of Ellorn/Tontoly\|Tontoly]]
 	Replenishes 10 random quality bait every day
 - Obsidian Hunter's Armor - Forged by [[NPCs/Fatebound/Jerome\|Jerome]] ==WIP==

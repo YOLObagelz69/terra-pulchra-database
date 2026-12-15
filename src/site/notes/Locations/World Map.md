@@ -37,7 +37,7 @@ The world, and everything inside.
 #### [[Locations/Continent of Cauldear/Cauldear\|Cauldear]]
 - [[Locations/Continent of Cauldear/Region of Cyllvarr/Cyllvarr\|Cyllvarr]]
 	[[Locations/Continent of Cauldear/Region of Cyllvarr/Belle\|Belle]]
-	[[Locations/Continent of Cauldear/Region of Cyllvarr/Agréable\|Agréable]]
+	[[Locations/Continent of Cauldear/Region of Cyllvarr/Agréable/Agréable\|Agréable]]
 	[[Locations/Continent of Cauldear/Region of Cyllvarr/North Star\|North Star]]
 	[[Locations/Continent of Cauldear/Region of Cyllvarr/Soaring Peaks\|Soaring Peaks]]
 - [[Locations/Continent of Cauldear/Region of Cynndarr/Cynndarr\|Cynndarr]]

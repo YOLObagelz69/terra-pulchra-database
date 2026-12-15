@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/time/timeline-2-0/","tags":["Lore/Time"],"updated":"2026-12-15T02:35:25.011-08:00","dg-note-properties":{"tags":["Lore/Time"]}}
+{"dg-publish":true,"permalink":"/time/timeline-2-0/","tags":["Lore/Time"],"updated":"2026-12-15T02:39:16.443-08:00","dg-note-properties":{"tags":["Lore/Time"]}}
 ---
 
 *May [[NPCs/Jordan\|The Lord]] grant me the strength to update this.*
@@ -16,7 +16,7 @@ Entries will be formatted with both daily and hourly events happening chronologi
 - New Month
 	\#### MMMM, YYYY(a b or c) - (Current Season)
 - New Year
-	\### YYYY(next in sequence to a b or c)
+	\### YYYY(next in sequence of a b or c)
 ==Remove Backslashes on Copy==
 
 ###### Legend
@@ -46,7 +46,8 @@ After her few days journey, she finds the hunter's camp and swiftly takes the re
 # Campaign History
 
 ---
-#### Formund 18th, 8309a - Campaign Begins
+#### Formund, 8309a - Spring
+##### (The Time before Obsidian)
 ###### Formund 18th, 8309a - Wharfenn - Full Moon - Session 1
 Campaign began.
 	Finding [[Locations/Continent of In-Posterum/Region of Arkanas/Honeywood\|Honeywood]]

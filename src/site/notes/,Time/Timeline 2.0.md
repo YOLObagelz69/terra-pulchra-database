@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/time/timeline-2-0/","tags":["Lore/Time"],"updated":"2026-12-15T02:24:31.659-08:00","dg-note-properties":{"tags":["Lore/Time"]}}
+{"dg-publish":true,"permalink":"/time/timeline-2-0/","tags":["Lore/Time"],"updated":"2026-12-15T02:32:25.442-08:00","dg-note-properties":{"tags":["Lore/Time"]}}
 ---
 
 *May The Lord grant me the strength to update this.*
@@ -46,6 +46,7 @@ After her few days journey, she finds the hunter's camp and swiftly takes the re
 # Campaign History
 
 ---
+#### Formund 18th, 8309a - Campaign Begins
 ###### Formund 18th, 8309a - Wharfenn - Full Moon - Session 1
 Campaign began.
 	Finding [[Locations/Continent of In-Posterum/Region of Arkanas/Honeywood\|Honeywood]]

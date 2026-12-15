@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/time/timeline-2-0/","tags":["Lore/Time"],"updated":"2026-12-15T02:39:16.443-08:00","dg-note-properties":{"tags":["Lore/Time"]}}
+{"dg-publish":true,"permalink":"/time/timeline-2-0/","tags":["Lore/Time"],"updated":"2026-12-15T02:44:31.385-08:00","dg-note-properties":{"tags":["Lore/Time"]}}
 ---
 
 *May [[NPCs/Jordan\|The Lord]] grant me the strength to update this.*
@@ -46,6 +46,7 @@ After her few days journey, she finds the hunter's camp and swiftly takes the re
 # Campaign History
 
 ---
+### 8309a
 #### Formund, 8309a - Spring
 ##### (The Time before Obsidian)
 ###### Formund 18th, 8309a - Wharfenn - Full Moon - Session 1
@@ -84,6 +85,7 @@ Yeti Hunting, and [[!Players/Tarx\|The man who fell from the sky]]
 Entry into [[Locations/Continent of In-Posterum/Region of Arkanas/Nemoros/Nemoros\|Nemoros]]
 ###### Augry 14th, 8309a - Ferun - New Moon
 The beginning of the [[Events/Nemoros Battle Tournament\|Nemoros Battle Tournament]]
+##### Session 7po
 ###### Augry 15th, 8309a - Sokturay - Waxing Crescent
 Day 2 of the [[Events/Nemoros Battle Tournament\|Nemoros Battle Tournament]]
 ###### Augry 16th, 8309a - Saurfay - Waxing Gibbous

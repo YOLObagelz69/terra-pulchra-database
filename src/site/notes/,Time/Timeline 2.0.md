@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/time/timeline-2-0/","tags":["Lore/Time"],"updated":"2026-12-20T23:29:23.402-08:00","dg-note-properties":{"tags":["Lore/Time"]}}
+{"dg-publish":true,"permalink":"/time/timeline-2-0/","tags":["Lore/Time"],"updated":"2026-12-20T23:37:48.755-08:00","dg-note-properties":{"tags":["Lore/Time"]}}
 ---
 
 *May [[NPCs/Jordan\|The Lord]] grant me the strength to update this.*
@@ -380,7 +380,8 @@ The Heist
 	[[!Players/The Players\|The Party]] meets up, and prepares to leave. One of the greeters stops them, and tells them that [[!Players/Tarx\|Tarx]] was brought back to their leader. They reluctantly decide to visit [[NPCs/Xanathar\|Xavier]], the leader of [[Locations/Continent of Cauldear/Region of Cyllvarr/Agréable/Agréable\|Agréable]].
 - ??? - ???
 	[[!Players/Tarx\|Tarx]] is dragged into a dungeon below a castle like building. Seeing a pile of treasures, she witnesses a huge, dark entity sitting atop it.
-### Intermission
+
+Intermission
 If you are reading this, just know I love you, and if you text me in my dm's with a screenshot of this message I'll give you one of Mháthair's inspirations for free. 
 P.S. Send me the shit I asked for like 6 months ago, god damn it.
 
@@ -388,10 +389,10 @@ P.S. Send me the shit I asked for like 6 months ago, god damn it.
 	[[!Players/The Players\|The Party]] enters the lobby of what seems like an irl bank. Entering the back room, a human in a huge cloak, scepter and massive crown can be seen. As the camera pans in, we see he is a child on his extravagant throne.
 	[[NPCs/Xanathar\|Xavier]], very deceptively, reveals he seems to know of our identities even without showing it beforehand.
 	He additionally reveals that he is basically in control of all the citizens in the city, as a sort of hivemind. 
-	He is basically insane, threatening us with both [[!Players/Tarx\|Tarx's]] and our lives. He claims he will give our team member back if we do favors for him, telling us to await for further instruction. Thus our new quest, [[Lore/Quests/The King's Odd Requests\|The King's Odd Requests]], begins.
-	==[[!Players/Texaqou Squall\|Tex]] is sent to do something devious to a child named Timmy.==
-	==[[!Players/Noémie\|Noémie]] is sent to a rich part of the city, to the ''Rockwells''.==
-	==[[!Players/Mháthair Nádúr\|Mháthair]] is sent to "The Henderson's"==
+	He is basically insane, threatening us with both [[!Players/Tarx\|Tarx's]] and our lives. He claims he will give our team member back if we do favors for him, telling us to await for further instruction. Thus our new quest, ==[[Lore/Quests/The King's Odd Requests\|The King's Odd Requests]]==, begins.
+	- [[!Players/Texaqou Squall\|Tex]] is sent to do something devious to a child named Timmy.
+	- [[!Players/Noémie\|Noémie]] is sent to a rich part of the city, to the ''Rockwells''.
+	- [[!Players/Mháthair Nádúr\|Mháthair]] is sent to "The Henderson's"
 	After this, he taps his scepter and a screen comes up, showing the three of [[!Players/The Players\|The Party]] he commanded on their journeys.
 	- [[!Players/Texaqou Squall\|Texaqou]] - 11:00 - Midday
 		He arrives to Timmy's lemonade stand. [[NPCs/Xanathar\|Xavier]] commands him to make the child cry. He claims Timmy has been too happy, and that this simply must change.

@@ -52,7 +52,11 @@
         "src/plugins/note-age-banner/index.js",
         "src/plugins/note-age-banner/styles/banner.scss",
         "src/plugins/note-age-banner/templates/banner.njk"
-      ]
+      ],
+      "settings": {
+        "maxAgeDays": 40,
+        "message": "It's been a while since I've edited this note; It may be outdated!"
+      }
     },
     "rounded-images": {
       "repo": "oleeskild/garden-plugin-rounded-images",

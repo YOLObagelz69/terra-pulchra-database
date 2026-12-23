@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/np-cs/coven-hag/","tags":["Characters/NPC"],"updated":"2026-09-14T21:44:05.497-07:00","dg-note-properties":{"tags":["Characters/NPC"]}}
+{"dg-publish":true,"permalink":"/np-cs/coven-hag/","tags":["Characters/NPC"],"created":"2026-09-11T23:55:35.645-07:00","updated":"2026-09-14T21:44:05.497-07:00","dg-note-properties":{"tags":["Characters/NPC"]}}
 ---
 
 Grendle Green Hag - left shoulder

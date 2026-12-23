@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/np-cs/non-player-characters-npc-s/","tags":["Lore","Characters/NPC"],"updated":"2026-11-07T16:09:27.892-08:00","dg-note-properties":{"tags":["Lore","Characters/NPC"]}}
+{"dg-publish":true,"permalink":"/np-cs/non-player-characters-npc-s/","tags":["Lore","Characters/NPC"],"created":"2026-09-14T21:16:33.042-07:00","updated":"2026-11-07T16:09:27.892-08:00","dg-note-properties":{"tags":["Lore","Characters/NPC"]}}
 ---
 
 The world of Pulchra Terra would be barren without the heart and soul being provided by the NPCs. This page, how NPCs are tagged, and overall formatting will be subject to change, but will (hopefully) serve as a comprehensive bus for finding any NPC.
@@ -8,7 +8,7 @@ The world of Pulchra Terra would be barren without the heart and soul being prov
 
 ### Groups
 - ##### Fatebound
-	Fatebound NPCs are specific player oriented characters who serve as major supports and additions to the main player squad. These characters are binded to [[!Players/The Players\|The Players]] through the same forms that binds the players. These include, but are not limited to:
+	Fatebound NPCs are specific player oriented characters who serve as major supports and additions to the main player squad. These characters are binded to [[The Player Characters/The Players\|The Players]] through the same forms that binds the players. These include, but are not limited to:
 	[[NPCs/Fatebound/Mariachi\|Mariachi]]
 	[[NPCs/Fatebound/Jerome\|Jerome]]
 	[[NPCs/Fatebound/The Goob\|The Goob]]

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/np-cs/groups/the-obsidian-guard/","tags":["Groups","Groups/CharliesAngels"],"updated":"2026-11-07T16:09:27.961-08:00","dg-note-properties":{"tags":["Groups","Groups/CharliesAngels"],"aliases":["Obsidian Guard"]}}
+{"dg-publish":true,"permalink":"/np-cs/groups/the-obsidian-guard/","tags":["Groups","Groups/CharliesAngels"],"created":"2026-09-06T20:50:18.741-07:00","updated":"2026-11-07T16:09:27.961-08:00","dg-note-properties":{"tags":["Groups","Groups/CharliesAngels"],"aliases":["Obsidian Guard"]}}
 ---
 
 Members of [[NPCs/Charlie/Charlie\|Charlie's]] personal army.

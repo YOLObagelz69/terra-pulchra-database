@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/np-cs/charlie/obsidian-captain/","tags":["Groups/CharliesAngels","Characters/NPC"],"updated":"2026-11-07T16:10:24.979-08:00","dg-note-properties":{"tags":["Groups/CharliesAngels","Characters/NPC"],"aliases":["Captain","Captains"]}}
+{"dg-publish":true,"permalink":"/np-cs/charlie/obsidian-captain/","tags":["Groups/CharliesAngels","Characters/NPC"],"created":"2026-08-26T16:36:39.511-07:00","updated":"2026-11-07T16:10:24.979-08:00","dg-note-properties":{"tags":["Groups/CharliesAngels","Characters/NPC"],"aliases":["Captain","Captains"]}}
 ---
 
 Gifted [[Lore/Soul Fire\|Soul Fire]] by Charlie

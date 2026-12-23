@@ -1,18 +1,18 @@
 ---
-{"dg-publish":true,"permalink":"/worldly-possessions/magic-shit/magic-items/","tags":["WorldlyPossession/Magic"],"updated":"2026-12-11T19:05:46.878-08:00","dg-note-properties":{"tags":["WorldlyPossession/Magic"]}}
+{"dg-publish":true,"permalink":"/worldly-possessions/magic-shit/magic-items/","tags":["WorldlyPossession/Magic","WorldlyPossession/Item"],"created":"2026-08-26T17:36:10.010-07:00","updated":"2026-12-22T19:38:05.567-08:00","dg-note-properties":{"tags":["WorldlyPossession/Magic","WorldlyPossession/Item"]}}
 ---
 
-A comprehensive list of Magical Items [[!Players/The Players\|The Players]] have collected and their sources
+A comprehensive list of Magical Items [[The Player Characters/The Players\|The Players]] have collected and their sources
 
 [[Worldly Possessions/Magic shit/Orbs of Power\|Orbs of Power]]
 	(0) Strength
 	(1) Dexterity
-		1 - [[!Players/Texaqou Squall\|Texaqou Squall]]
+		1 - [[The Player Characters/Texaqou Squall\|Texaqou Squall]]
 	(0) Constitution
 	(1) Intelligence
-		1 - [[!Players/Yunai\|Yunai]]
+		1 - [[The Player Characters/Yunai\|Yunai]]
 	(1) Wisdom
-		1 - [[!Players/Mháthair Nádúr\|Mháthair Nádúr]]
+		1 - [[The Player Characters/Mháthair Nádúr\|Mháthair Nádúr]]
 	(0) Charisma
 	(0) Rainbow ???
 
@@ -26,11 +26,11 @@ A comprehensive list of Magical Items [[!Players/The Players\|The Players]] have
 	A bag who's opening leads to a pocket dimension for holding stuff
 - Bracers of Antiarchery - Bought from an unnamed antique shop in the [[Locations/Continent of Cauldear/Region of Cynndarr/South Star/South Star\|South Star]]
 	The wearer gains +2 to any projectile attacks and damage. They used to be cursed, preventing any projectile attacks to be made, but this has been resolved.
-- Cask of Preserving - [[!Players/Eleanor\|Eleanor]] Family Home
+- Cask of Preserving - [[The Player Characters/Eleanor\|Eleanor]] Family Home
 	Similar to bag of holding, but specifically for food. Preserves any organics inside as though frozen in time.
 - Cape of Foresight - Looted from decrepit mansion in [[Locations/Continent of In-Posterum/Region of Arkanas/Honeywood\|Honeywood]]
 	Roll an insight check against a target's deception, if you succeed you know their exact health.
-- Cloak of Damage Resistances - [[!Players/Eleanor\|Eleanor]] Family Home ==WIP==
+- Cloak of Damage Resistances - [[The Player Characters/Eleanor\|Eleanor]] Family Home ==WIP==
 	does somfin
 - Crossbow of 2x bolts/attack - ??? ==WIP==
 	doe what it says on the tin
@@ -67,7 +67,7 @@ A comprehensive list of Magical Items [[!Players/The Players\|The Players]] have
 	If the target is not an ally, they must surpass a wisdom save against the caster's spell save DC.
 - Ring of Protection +1 - [[Locations/Chain Franchises/The Exchange\|The Exchange]]
 	+1 to Wis mod, saving throws, and AC
-- Symbol of Aphrodite - [[!Players/Eleanor\|Eleanor]] Family Home ==WIP==
+- Symbol of Aphrodite - [[The Player Characters/Eleanor\|Eleanor]] Family Home ==WIP==
 	+1 to spell saves and attacks, healing spells heal at 150%, and +1 CHA mod.
 	Additionally, become vulnerable (2x damage) to the first hit from any/each enemy that attacks every round
 - Western Hat - [[Locations/Night Realm/Night Realm\|Night Market]]

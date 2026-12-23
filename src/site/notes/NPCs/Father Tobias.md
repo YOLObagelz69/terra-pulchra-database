@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/np-cs/father-tobias/","tags":["Characters/NPC"],"updated":"2026-09-14T21:44:11.648-07:00","dg-note-properties":{"tags":["Characters/NPC"]}}
+{"dg-publish":true,"permalink":"/np-cs/father-tobias/","tags":["Characters/NPC"],"created":"2026-09-04T23:25:40.539-07:00","updated":"2026-09-14T21:44:11.648-07:00","dg-note-properties":{"tags":["Characters/NPC"]}}
 ---
 
 *"The victims of the Skirmish of Fire wish for your word"*

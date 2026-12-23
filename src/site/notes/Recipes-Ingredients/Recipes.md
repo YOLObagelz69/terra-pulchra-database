@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/recipes-ingredients/recipes/","tags":["Recipe"],"updated":"2026-09-14T16:04:11.978-07:00","dg-note-properties":{"tags":["Recipe"]}}
+{"dg-publish":true,"permalink":"/recipes-ingredients/recipes/","tags":["Recipe"],"created":"2026-08-26T17:08:05.707-07:00","updated":"2026-09-14T16:04:11.978-07:00","dg-note-properties":{"tags":["Recipe"]}}
 ---
 
 All the junk we can make

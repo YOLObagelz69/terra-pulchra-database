@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/np-cs/fatebound/mariachi/","tags":["Characters/NPC","Characters/Fatebound"],"updated":"2026-09-14T21:43:08.054-07:00","dg-note-properties":{"tags":["Characters/NPC","Characters/Fatebound"]}}
+{"dg-publish":true,"permalink":"/np-cs/fatebound/mariachi/","tags":["Characters/NPC","Characters/Fatebound"],"created":"2026-08-26T17:48:58.536-07:00","updated":"2026-09-14T21:43:08.054-07:00","dg-note-properties":{"tags":["Characters/NPC","Characters/Fatebound"]}}
 ---
 
 A gigantic black "dog" with a mechanical harness that provides certain bonuses.

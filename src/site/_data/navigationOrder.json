@@ -1,0 +1,300 @@
+{
+  "/": [
+    "PulchraPedia",
+    "Time",
+    "The Player Characters",
+    "NPCs",
+    "Locations",
+    "Lore",
+    "Events",
+    "Worldly Possessions",
+    "Recipes-Ingredients"
+  ],
+  "/Time": [
+    "Timeline 2.0",
+    "Time",
+    "A Years",
+    "B Years",
+    "C Years"
+  ],
+  "/The Player Characters": [
+    "Eleanor",
+    "John",
+    "Mháthair Nádúr",
+    "Noémie",
+    "Tarx",
+    "Texaqou Squall",
+    "The Players",
+    "Yunai",
+    "Battle Perks"
+  ],
+  "/NPCs": [
+    "Charlie",
+    "Fatebound",
+    "Groups",
+    "Awech",
+    "Azuley Alastair",
+    "Bark",
+    "Captain Leohard",
+    "Captain Philbarry",
+    "Carthal",
+    "chaos elemental",
+    "Counselor Loe",
+    "Coven Hag",
+    "Denim & Iuanus",
+    "Dustin",
+    "Father Tobias",
+    "James Turnion (Sonion)",
+    "Jelesain the Coachman",
+    "Jordan",
+    "Mother Miranda",
+    "Non-Player-Characters (NPC's)",
+    "Octo",
+    "Orhon",
+    "Orion",
+    "Sentient Sunflower",
+    "Squeezy",
+    "Tenn",
+    "The Blind Swordsman",
+    "The Emperor of Nemoros",
+    "The White Knight (lol)",
+    "Xanathar"
+  ],
+  "/NPCs/Charlie": [
+    "Charlie",
+    "Obsidian Captain",
+    "Obsidian Hunter",
+    "Obsidian Paladin"
+  ],
+  "/NPCs/Fatebound": [
+    "Bernal",
+    "Charlemagne",
+    "Grista",
+    "Jerome",
+    "Mariachi",
+    "The Goob"
+  ],
+  "/NPCs/Groups": [
+    "Fallion's Brigade",
+    "Nemoros Freedom Fighters",
+    "The Goblins",
+    "The Obsidian Guard",
+    "The Orcs"
+  ],
+  "/Locations": [
+    "World Map",
+    "Continent of Cauldear",
+    "Continent of Gaia",
+    "Continent of Geb",
+    "Continent of In-Posterum",
+    "Continent of Midgard",
+    "Continent of Nagare Ni Sakaiatte Tatsue",
+    "Islands",
+    "Oceans and Seas",
+    "Night Realm",
+    "The Shadowfell",
+    "Chain Franchises"
+  ],
+  "/Locations/Continent of Cauldear": [
+    "Region of Cyllvarr",
+    "Region of Cynndarr",
+    "Region of Fallzeer",
+    "Region of Korrmear",
+    "Cauldear"
+  ],
+  "/Locations/Continent of Cauldear/Region of Cyllvarr": [
+    "Agréable",
+    "Belle",
+    "Cyllvarr",
+    "North Star",
+    "Soaring Peaks"
+  ],
+  "/Locations/Continent of Cauldear/Region of Cyllvarr/Agréable": [
+    "Agréable",
+    "New Heights"
+  ],
+  "/Locations/Continent of Cauldear/Region of Cynndarr": [
+    "Parfaite",
+    "South Star",
+    "Cynndarr"
+  ],
+  "/Locations/Continent of Cauldear/Region of Cynndarr/Parfaite": [
+    "Parfaite",
+    "The Court",
+    "WLW Bar"
+  ],
+  "/Locations/Continent of Cauldear/Region of Cynndarr/South Star": [
+    "South Star",
+    "South Star Inn"
+  ],
+  "/Locations/Continent of Cauldear/Region of Fallzeer": [
+    "Cellium",
+    "Destin",
+    "Enchanted Forest",
+    "Fallzeer",
+    "Fate",
+    "Grande Lake",
+    "Kismet",
+    "Le Buisson D'Aphrodite"
+  ],
+  "/Locations/Continent of Cauldear/Region of Korrmear": [
+    "Longue Savannah",
+    "Intellectuelle",
+    "Korrmear",
+    "Lemoin",
+    "Lorryian Rainforest",
+    "Remarquable",
+    "Superieure"
+  ],
+  "/Locations/Continent of Cauldear/Region of Korrmear/Longue Savannah": [
+    "Elegance",
+    "Exceptionnelle",
+    "Longue Savannah"
+  ],
+  "/Locations/Continent of Gaia": [
+    "Gaia"
+  ],
+  "/Locations/Continent of Geb": [
+    "City of Geb",
+    "Geb",
+    "Port Geb",
+    "Wildfire"
+  ],
+  "/Locations/Continent of In-Posterum": [
+    "Region of Arkanas",
+    "Region of Ellorn",
+    "Region of Oalorial",
+    "In-Posterum"
+  ],
+  "/Locations/Continent of In-Posterum/Region of Arkanas": [
+    "Nemoros",
+    "Arkanas",
+    "Fort Determination",
+    "Honeywood",
+    "Orikstead",
+    "Rummulle",
+    "The Orange Coast"
+  ],
+  "/Locations/Continent of In-Posterum/Region of Arkanas/Nemoros": [
+    "Black Star Inn",
+    "Jerome's Smithy",
+    "Miranda's Church",
+    "Nemoros",
+    "Nemoros Air Strip",
+    "The Center of the World",
+    "The Coven"
+  ],
+  "/Locations/Continent of In-Posterum/Region of Ellorn": [
+    "Subregion of the Dark Hills",
+    "Austin",
+    "Ellorn",
+    "Iliden",
+    "Korsk City",
+    "Tontoly"
+  ],
+  "/Locations/Continent of In-Posterum/Region of Ellorn/Subregion of the Dark Hills": [
+    "Dark Hills"
+  ],
+  "/Locations/Continent of In-Posterum/Region of Oalorial": [
+    "Subregion of The Badlands",
+    "Flava Forest",
+    "Golden Fields",
+    "Hanover",
+    "Highside",
+    "Mount Sacripicium",
+    "Oalorial",
+    "Pullara",
+    "The Kaskades",
+    "Titan Castle",
+    "Warncr"
+  ],
+  "/Locations/Continent of In-Posterum/Region of Oalorial/Subregion of The Badlands": [
+    "Borshoun City",
+    "The Badlands"
+  ],
+  "/Locations/Continent of Midgard": [
+    "Hearth",
+    "Ice Lake",
+    "Iced Forest",
+    "Midgard",
+    "Mountains of the All-Eater",
+    "The Roaring Mountains"
+  ],
+  "/Locations/Continent of Nagare Ni Sakaiatte Tatsue": [
+    "Nagare Ni Sakaiatte Tatsue"
+  ],
+  "/Locations/Islands": [
+    "Ignotus Forest",
+    "Pirates Cove",
+    "Runaway Isle",
+    "The Islands of Nine"
+  ],
+  "/Locations/Oceans and Seas": [
+    "Cauldear Ocean",
+    "Errington Ocean",
+    "Inanis Ocean",
+    "Obsidian Sea",
+    "Perovion Ocean"
+  ],
+  "/Locations/Night Realm": [
+    "Night Realm"
+  ],
+  "/Locations/The Shadowfell": [
+    "The Shadowfell"
+  ],
+  "/Locations/Chain Franchises": [
+    "Celestial Trees",
+    "Fighter's Guild",
+    "Hunter's Guild",
+    "Monster Hunter's Guild",
+    "The Exchange"
+  ],
+  "/Lore": [
+    "Quests",
+    "Charlie's Diary",
+    "Grand War",
+    "Soul Fire"
+  ],
+  "/Lore/Quests": [
+    "Azuley's Favors",
+    "Populating Agréable",
+    "The King's Odd Requests",
+    "ㅤQuest Log"
+  ],
+  "/Events": [
+    "Elon-Dae Comet",
+    "Nemoros Battle Tournament"
+  ],
+  "/Worldly Possessions": [
+    "Magic shit",
+    "Items",
+    "Vehicles"
+  ],
+  "/Worldly Possessions/Magic shit": [
+    "Magic Items",
+    "Orbs of Power"
+  ],
+  "/Worldly Possessions/Items": [
+    "Adamantine Briefcase",
+    "Alchemy Table"
+  ],
+  "/Worldly Possessions/Vehicles": [
+    "Landlocked",
+    "Waterborne"
+  ],
+  "/Worldly Possessions/Vehicles/Landlocked": [
+    "The Party's Trusty Cart"
+  ],
+  "/Worldly Possessions/Vehicles/Waterborne": [
+    "Merchant Ship",
+    "Pirate Schooner",
+    "Pirate Sloop"
+  ],
+  "/Recipes-Ingredients": [
+    "Arby's Extra Crispy Spicy Chicken Sandwich",
+    "Crimson Heart",
+    "Fairy Dust",
+    "Pegasus Feathers",
+    "Recipes"
+  ]
+}

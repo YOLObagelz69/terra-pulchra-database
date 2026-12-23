@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/locations/continent-of-in-posterum/in-posterum/","tags":["Location/Continent"],"updated":"2026-11-06T20:00:28.613-08:00","dg-note-properties":{"tags":["Location/Continent"]}}
+{"dg-publish":true,"permalink":"/locations/continent-of-in-posterum/in-posterum/","tags":["Location/Continent"],"created":"2026-08-28T22:05:46.819-07:00","updated":"2026-11-06T20:00:28.613-08:00","dg-note-properties":{"tags":["Location/Continent"]}}
 ---
 
 The starting continent

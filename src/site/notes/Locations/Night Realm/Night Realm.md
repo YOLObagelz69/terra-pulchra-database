@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/locations/night-realm/night-realm/","tags":["Location/Realm","WIP"],"updated":"2026-11-06T21:48:23.236-08:00","dg-note-properties":{"tags":["Location/Realm","WIP"],"aliases":["Night Tokens","Night Token","Night Market"]}}
+{"dg-publish":true,"permalink":"/locations/night-realm/night-realm/","tags":["Location/Realm","WIP"],"created":"2026-08-26T17:34:13.975-07:00","updated":"2026-11-06T21:48:23.236-08:00","dg-note-properties":{"tags":["Location/Realm","WIP"],"aliases":["Night Tokens","Night Token","Night Market"]}}
 ---
 
 Throughout the world are Night Tokens, which allow visit to [[NPCs/The White Knight (lol)\|The White Knight (lol)]], who sells the party assorted [[Worldly Possessions/Magic shit/Magic Items\|Magic Items]] at the [[Locations/Night Realm/Night Realm\|Night Market]]. 
@@ -26,7 +26,7 @@ There is a large circular ring of doors that correspond to each of the Destiny C
 - 10 - ??
 - 9 - ??
 - 8 - [[Locations/Continent of In-Posterum/Region of Oalorial/Golden Fields\|Golden Fields]] 
-	There is a standard wooden door. Inside seems to be bookshelves and desks filled with notes and vials. A tall corpse goes around the room attempting to draw something. Near him is a ball that seems to be looking around the room. It focuses on [[!Players/Mháthair Nádúr\|Mháthair]] through the barrier of the realm. The corpse switches his vision and focuses on her as well, and speaks. He is greatly confused, and they have a quick chat. His name is [[NPCs/Fatebound/Charlemagne\|Charlemagne]], and he says he is residing against his will within a castle in [[Locations/Continent of In-Posterum/Region of Oalorial/Golden Fields\|Golden Fields]].
+	There is a standard wooden door. Inside seems to be bookshelves and desks filled with notes and vials. A tall corpse goes around the room attempting to draw something. Near him is a ball that seems to be looking around the room. It focuses on [[The Player Characters/Mháthair Nádúr\|Mháthair]] through the barrier of the realm. The corpse switches his vision and focuses on her as well, and speaks. He is greatly confused, and they have a quick chat. His name is [[NPCs/Fatebound/Charlemagne\|Charlemagne]], and he says he is residing against his will within a castle in [[Locations/Continent of In-Posterum/Region of Oalorial/Golden Fields\|Golden Fields]].
 - 7 - ??
 - 6 - ??
 - 5 - ??

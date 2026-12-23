@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/lore/charlie-s-diary/","tags":["Groups/CharliesAngels","Lore"],"updated":"2026-09-13T23:44:28.152-07:00","dg-note-properties":{"tags":["Groups/CharliesAngels","Lore"]}}
+{"dg-publish":true,"permalink":"/lore/charlie-s-diary/","tags":["Groups/CharliesAngels","Lore"],"created":"2026-09-09T09:09:02.667-07:00","updated":"2026-09-13T23:44:28.152-07:00","dg-note-properties":{"tags":["Groups/CharliesAngels","Lore"]}}
 ---
 
 Page 1 - Not yet obtained

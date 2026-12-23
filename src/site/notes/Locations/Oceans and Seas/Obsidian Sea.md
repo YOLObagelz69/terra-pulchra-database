@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/locations/oceans-and-seas/obsidian-sea/","tags":["Location/Sea"],"updated":"2026-10-02T19:46:22.748-07:00","dg-note-properties":{"tags":["Location/Sea"]}}
+{"dg-publish":true,"permalink":"/locations/oceans-and-seas/obsidian-sea/","tags":["Location/Sea"],"created":"2026-09-13T08:11:16.099-07:00","updated":"2026-10-02T19:46:22.748-07:00","dg-note-properties":{"tags":["Location/Sea"]}}
 ---
 
 A large stretch of water which spans the gap between the continent of [[Locations/Continent of Cauldear/Cauldear\|Cauldear]] and [[Locations/Continent of In-Posterum/In-Posterum\|In-Posterum]].

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/events/nemoros-battle-tournament/","tags":["Event"],"updated":"2026-10-10T15:22:04.059-07:00","dg-note-properties":{"tags":["Event"]}}
+{"dg-publish":true,"permalink":"/events/nemoros-battle-tournament/","tags":["Event"],"created":"2026-09-07T15:24:36.008-07:00","updated":"2026-10-10T15:22:04.059-07:00","dg-note-properties":{"tags":["Event"]}}
 ---
 
 A three day celebration of [[Locations/Continent of In-Posterum/Region of Arkanas/Nemoros/Nemoros\|Nemoros']] pride which is held every four years. When the grounds are set, there is a large colosseum surrounded by hundreds of tents filled with food and activities. 

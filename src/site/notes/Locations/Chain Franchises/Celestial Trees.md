@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/locations/chain-franchises/celestial-trees/","tags":["Location","Lore"],"updated":"2026-10-11T14:58:45.013-07:00","dg-note-properties":{"tags":["Location","Lore"],"aliases":["Celestial Tree","Tree","Trees","The Deer","The Bear","The Octopus","The Bird","Celestial Beast","Celestial Beasts","Beasts"]}}
+{"dg-publish":true,"permalink":"/locations/chain-franchises/celestial-trees/","tags":["Location","Lore"],"created":"2026-09-12T21:08:35.232-07:00","updated":"2026-10-11T14:58:45.013-07:00","dg-note-properties":{"tags":["Location","Lore"],"aliases":["Celestial Tree","Tree","Trees","The Deer","The Bear","The Octopus","The Bird","Celestial Beast","Celestial Beasts","Beasts"]}}
 ---
 
 #### The Trees

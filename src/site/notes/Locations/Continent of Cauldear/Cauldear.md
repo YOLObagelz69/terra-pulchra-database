@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/locations/continent-of-cauldear/cauldear/","tags":["Location/Continent"],"updated":"2026-11-07T15:56:45.588-08:00","dg-note-properties":{"tags":["Location/Continent"]}}
+{"dg-publish":true,"permalink":"/locations/continent-of-cauldear/cauldear/","tags":["Location/Continent"],"created":"2026-09-12T23:32:33.811-07:00","updated":"2026-11-07T15:56:45.588-08:00","dg-note-properties":{"tags":["Location/Continent"]}}
 ---
 
 The elven continent, which contains the regions of [[Locations/Continent of Cauldear/Region of Fallzeer/Fallzeer\|Fallzeer]], [[Locations/Continent of Cauldear/Region of Cynndarr/Cynndarr\|Cynndarr]], [[Locations/Continent of Cauldear/Region of Cyllvarr/Cyllvarr\|Cyllvarr]], [[Locations/Continent of Cauldear/Region of Korrmear/Korrmear\|Korrmear]]. 

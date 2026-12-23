@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/locations/continent-of-cauldear/region-of-cynndarr/parfaite/parfaite/","tags":["Location/City"],"updated":"2026-10-22T21:10:47.532-07:00","dg-note-properties":{"tags":["Location/City"]}}
+{"dg-publish":true,"permalink":"/locations/continent-of-cauldear/region-of-cynndarr/parfaite/parfaite/","tags":["Location/City"],"created":"2026-09-13T07:22:06.929-07:00","updated":"2026-10-22T21:10:47.532-07:00","dg-note-properties":{"tags":["Location/City"]}}
 ---
 
 A small city in [[Locations/Continent of Cauldear/Region of Cynndarr/Cynndarr\|Cynndarr]], [[Locations/Continent of Cauldear/Cauldear\|Cauldear]], similar in build to [[Locations/Continent of In-Posterum/Region of Arkanas/Fort Determination\|Fort Determination]]. It is a bustling compact military city.

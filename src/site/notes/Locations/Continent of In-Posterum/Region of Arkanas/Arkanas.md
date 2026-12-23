@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/locations/continent-of-in-posterum/region-of-arkanas/arkanas/","tags":["Location/Region"],"updated":"2026-09-13T23:43:59.251-07:00","dg-note-properties":{"tags":["Location/Region"]}}
+{"dg-publish":true,"permalink":"/locations/continent-of-in-posterum/region-of-arkanas/arkanas/","tags":["Location/Region"],"created":"2026-09-12T23:42:07.001-07:00","updated":"2026-09-13T23:43:59.251-07:00","dg-note-properties":{"tags":["Location/Region"]}}
 ---
 
 A region within the continent of [[Locations/Continent of In-Posterum/In-Posterum\|In-Posterum]].

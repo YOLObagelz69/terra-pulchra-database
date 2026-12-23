@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/locations/continent-of-in-posterum/region-of-oalorial/oalorial/","tags":["Location/Region"],"updated":"2026-09-13T23:46:25.314-07:00","dg-note-properties":{"tags":["Location/Region"]}}
+{"dg-publish":true,"permalink":"/locations/continent-of-in-posterum/region-of-oalorial/oalorial/","tags":["Location/Region"],"created":"2026-09-12T23:47:21.529-07:00","updated":"2026-09-13T23:46:25.314-07:00","dg-note-properties":{"tags":["Location/Region"]}}
 ---
 
 A region within the continent of [[Locations/Continent of In-Posterum/In-Posterum\|In-Posterum]].

@@ -54,7 +54,7 @@
         "src/plugins/note-age-banner/templates/banner.njk"
       ],
       "settings": {
-        "maxAgeDays": 40,
+        "maxAgeDays": 182.5,
         "message": "It's been a while since I've edited this note; It may be outdated!"
       }
     },

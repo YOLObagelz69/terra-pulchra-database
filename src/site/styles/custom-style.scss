@@ -1,8 +1,32 @@
 body {
-    :where(.theme-dark) {
+:where(.theme-dark) {
     color-scheme: dark;
+    --background-primary: #f7db74;
+    --background-primary-alt: #181c18;
+    --background-secondary: #171b17;
+    --background-secondary-alt: #1e231d;
+    --background-modifier-border: #2a3129;
+    --background-modifier-hover: #232922;
+    --surface: #1a1f1a;
+    --surface-inset: #222821;
+    --text-normal: #e3e7e1;
+    --text-muted: #aab4a5;
+    --text-faint: #788273;
     --text-accent: #947f33;
-    }
+    --text-accent-hover: #b6dcaa;
+    --text-on-accent: #10200d;
+    --interactive-accent: #8cbf7f;
+    --interactive-accent-hover: #a6d299;
+    --interactive-normal: #232922;
+    --interactive-hover: #2a3129;
+    --link-color: var(--text-accent);
+    --link-color-hover: var(--text-accent-hover);
+    --text-selection: rgba(156, 201, 143, 0.25);
+    --text-highlight-bg: rgba(214, 196, 90, 0.3);
+    --rule: #333b31;
+    --accent-wash: rgba(156, 201, 143, 0.1);   
+}
+    
     /***
       ADD YOUR CUSTOM STYLING HERE. (INSIDE THE body {...} section.)
       IT WILL TAKE PRECEDENCE OVER THE STYLING IN THE STYLE.CSS FILE.

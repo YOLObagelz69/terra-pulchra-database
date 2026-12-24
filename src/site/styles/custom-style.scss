@@ -1,30 +1,10 @@
 body {
-.theme-light {
-    color-scheme: light;
-    --background-primary: #fad948;
-    --background-primary-alt: #fad948;
-    --background-secondary: #fad948;
-    --background-secondary-alt: #fad948;
-    --background-modifier-border: #e1e3e1;
-    --background-modifier-hover: #e6e9e7;
-    --surface: #fad948;
-    --surface-inset: #eceeec;
-    --text-normal: #191c1b;
-    --text-muted: #42493e;
-    --text-faint: #6f7769;
-    --text-accent: #33602d;
-    --text-accent-hover: #4b7a43;
-    --text-on-accent: #ffffff;
-    --interactive-accent: #33602d;
-    --interactive-accent-hover: #4b7a43;
-    --interactive-normal: #e6e9e7;
-    --interactive-hover: #e1e3e1;
-    --link-color: var(--text-accent);
-    --link-color-hover: var(--text-accent-hover);
-    --text-selection: rgba(51, 96, 45, 0.18);
-    --text-highlight-bg: rgba(214, 196, 90, 0.35);
-    --rule: #c2c9bb;
-    --accent-wash: rgba(51, 96, 45, 0.09);
+.theme-dark {
+    background: #fad948;
+    color: #fefefe;
+    font-size: 16px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
 }
 
     

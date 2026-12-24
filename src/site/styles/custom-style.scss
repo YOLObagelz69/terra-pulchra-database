@@ -19,10 +19,9 @@ body {
         textContent: "."
     }
     .filetree-sidebar.dg-nav-tools {
-        clientWidth
-: 
-250
-        
+        clientWidth: 2500;
+        offsetWidth: 2500;
+        scrollWidth: 2500;
     }
     //  .content {
     //   font-size: 14px;

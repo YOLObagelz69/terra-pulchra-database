@@ -18,7 +18,13 @@ body {
     .search-keys {
         textContent: "."
     }
-    // .filetree-sidebar
+    .filetree-sidebar {
+        width: 2500;
+        clientWidth: 2500;
+        offsetWidth: 2500;
+        scrollWidth: 2500;
+        background: black;
+    }
     .dg-nav-tools {
         clientWidth: 2500;
         offsetWidth: 2500;

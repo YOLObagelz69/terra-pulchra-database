@@ -19,7 +19,10 @@ body {
         textContent: "."
     }
     .filetree-sidebar.dg-nav-tools {
-        scrollWidth: 500
+        clientWidth
+: 
+250
+        
     }
     //  .content {
     //   font-size: 14px;

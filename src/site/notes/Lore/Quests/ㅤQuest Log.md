@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/lore/quests/quest-log/","tags":["Lore/Quests","Lore/Quests/Optional"],"created":"2026-12-15T01:40:21.491-08:00","updated":"2026-12-22T21:49:06.511-08:00","dg-note-properties":{"tags":["Lore/Quests","Lore/Quests/Optional"],"aliases":["Quest Log"]}}
+{"dg-publish":true,"permalink":"/lore/quests/quest-log/","tags":["Lore/Quests","Lore/Quests/Optional"],"created":"2026-12-15T01:40:21.491-08:00","updated":"2026-12-24T10:33:41.994-08:00","dg-note-properties":{"tags":["Lore/Quests","Lore/Quests/Optional"],"aliases":["Quest Log"]}}
 ---
 
 ## Active Quests
@@ -11,6 +11,7 @@
 [[Lore/Quests/Populating Agréable\|Populating Agréable]]
 ## Completed Quests
 ---
+~~[[Trouble in Honeywood\|Trouble in Honeywood]]~~
 ~~[[Lore/Quests/The King's Odd Requests\|The King's Odd Requests]]~~
 
 
@@ -24,11 +25,7 @@ Texaqou Squall Session 0: Package Delivery
 	On delivery, Tex was informed to go alone to a rendezvous, but he decided to bring Mhathair and Tarx. Tarx had to bail, but Mhathair remained hidden during the entire session. Chaos ensued.
 	Gained improved hunters mark on completion.
 
-Saving Honeywood
-	Given by Bernal in the town of Honeywood. Deadline of 1 week.
-	Gain the goblins favor, get supplies from the manor, and crash the nearby orc settlement.
-	Killed hag, but the orcs outwitted us and raided the town in our absence. Eleanor died during orc raid. Need to go back to Honeywood and release it from orc occupation.
-	Quest Ending acquired: Survivor of Honeywood. Tex visited by stars, Gained +5 health party wide.
+
 
 Find Rylir (Tex project save world quest equivalent)
 	Texaqou's personal quest.
